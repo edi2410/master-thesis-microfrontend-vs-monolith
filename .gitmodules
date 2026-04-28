@@ -1,0 +1,6 @@
+[submodule "dev-esustav-public"]
+	path = dev-esustav-public
+	url = git@github.com:edi2410/dev-esustav-public.git
+[submodule "dev-esustav-mfe"]
+	path = dev-esustav-mfe
+	url = git@github.com:edi2410/dev-esustav-mfe.git

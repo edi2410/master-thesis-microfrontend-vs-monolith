@@ -1,0 +1,292 @@
+
+ NX   Running target build for 8 projects:
+
+- eaktivnosti
+- shared
+- epartneri
+- eizbori
+- suprach
+- eadmin
+- einfo
+- shell
+
+
+
+> nx run shared:build
+
+> npx tsc --project tsconfig.json
+
+
+> nx run suprach:build
+
+> npm run build
+
+
+> @esustav/suprach@1.0.0 build
+> webpack --mode production
+
+assets by status 1.89 MiB [1m[32m[cached][39m[22m 18 assets
+assets by path [1m[32m.[39m[22m 8.25 KiB
+  asset [1m[32mremoteEntry.js[39m[22m 7.93 KiB [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: suprach)
+  asset [1m[32mindex.html[39m[22m 326 bytes [1m[33m[compared for emit][39m[22m
+orphan modules 4.52 MiB [1m[33m[orphan][39m[22m 1395 modules
+runtime modules 40.2 KiB 28 modules
+built modules 5.67 MiB (javascript) 252 bytes (consume-shared) 210 bytes (share-init) [1m[33m[built][39m[22m
+  modules by path [1m../../node_modules/[39m[22m 5.56 MiB 87 modules
+  modules by path [1m./src/[39m[22m 107 KiB 19 modules
+  consume-shared-module modules 252 bytes
+    [1mconsume shared module (default) react@^18.2.0 (singleton) (fallback: ../../node_...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mconsume shared module (default) antd@^5.24.9 (singleton) (fallback: ../../node_m...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 4 modules
+  provide-module modules 210 bytes
+    [1mprovide shared module (default) antd@5.29.3 = ../../node_modules/an...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-dom@18.3.1 = ../../node_modules/reac...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-query@3.39.3 = ../../node_modules/react-qu...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 2 modules
+  [1mcontainer entry[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  686.ee63b258381ea3ecce4d.js (1.44 MiB)[39m[22m
+
+webpack 5.105.4 compiled with [1m[33m1 warning[39m[22m in 18536 ms
+
+> nx run shell:build
+
+> npm run build
+
+
+> @esustav/shell@1.0.0 build
+> webpack --mode production
+
+assets by status 2.2 MiB [1m[32m[cached][39m[22m 14 assets
+assets by path [1m[32m.[39m[22m 405 KiB
+  assets by path [1m[32m*.js[39m[22m 357 KiB
+    asset [1m[33mmain.60aa99d1eb68244304da.js[39m[22m [1m[33m333 KiB[39m[22m [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m [1m[33m[big][39m[22m (name: main) 1 related asset
+    asset [1m[32m592.7ec278380542dff2be5f.js[39m[22m 23.4 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m 1 related asset
+  asset [1m[32m9c45091b35dc8ab449b4.svg[39m[22m 47.6 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [from: src/assets/images/SUPRACH-icon.svg]
+  asset [1m[32mindex.html[39m[22m 322 bytes [1m[32m[emitted][39m[22m [1m[33m[compared for emit][39m[22m
+orphan modules 4.63 MiB [1m[33m[orphan][39m[22m 1460 modules
+runtime modules 22.3 KiB 15 modules
+built modules 5.78 MiB (javascript) 695 KiB (asset) 330 bytes (share-init) 294 bytes (consume-shared) 36 bytes (remote) [1m[33m[built][39m[22m
+  javascript modules 5.77 MiB 112 modules
+  asset modules 695 KiB (asset) 420 bytes (javascript) 10 modules
+  provide-module modules 294 bytes
+    [1mprovide shared module (default) @esustav/shared@1.0.0 = ../../packages/share...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 6 modules
+  consume-shared-module modules 294 bytes
+    [1mconsume shared module (default) react@^18.2.0 (singleton) (fallback: ../../node_...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 6 modules
+  remote-module modules 36 bytes (remote) 36 bytes (share-init)
+    [1mremote einfo/App[39m[22m 6 bytes (remote) 6 bytes (share-init) [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 5 modules
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  main.60aa99d1eb68244304da.js (333 KiB)
+  686.582c77487e5ea5c01ccd.js (1.44 MiB)[39m[22m
+
+[1m[33mWARNING[39m[22m in [1mentrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). This can impact web performance.
+Entrypoints:
+  main (333 KiB)
+      main.60aa99d1eb68244304da.js
+[39m[22m
+
+webpack 5.105.4 compiled with [1m[33m2 warnings[39m[22m in 18581 ms
+
+> nx run einfo:build
+
+> npm run build
+
+
+> @esustav/einfo@1.0.0 build
+> webpack --mode production
+
+assets by status 1.89 MiB [1m[32m[cached][39m[22m 19 assets
+assets by path [1m[32m.[39m[22m 8.28 KiB
+  asset [1m[32mremoteEntry.js[39m[22m 7.97 KiB [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: einfo)
+  asset [1m[32mindex.html[39m[22m 324 bytes [1m[33m[compared for emit][39m[22m
+orphan modules 4.52 MiB [1m[33m[orphan][39m[22m 1392 modules
+runtime modules 40.2 KiB 26 modules
+built modules 4.85 MiB (javascript) 252 bytes (consume-shared) 210 bytes (share-init) [1m[33m[built][39m[22m
+  modules by path [1m../../node_modules/[39m[22m 4.73 MiB 78 modules
+  modules by path [1m./src/[39m[22m 125 KiB 19 modules
+  consume-shared-module modules 252 bytes
+    [1mconsume shared module (default) react@^18.2.0 (singleton) (fallback: ../../node_...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mconsume shared module (default) antd@^5.24.9 (singleton) (fallback: ../../node_m...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 4 modules
+  provide-module modules 210 bytes
+    [1mprovide shared module (default) antd@5.29.3 = ../../node_modules/an...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-dom@18.3.1 = ../../node_modules/reac...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-query@3.39.3 = ../../node_modules/react-qu...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 2 modules
+  [1mcontainer entry[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  686.570e9ce879b26b142af7.js (1.44 MiB)[39m[22m
+
+webpack 5.105.4 compiled with [1m[33m1 warning[39m[22m in 18659 ms
+
+> nx run eaktivnosti:build
+
+> npm run build
+
+
+> @esustav/eaktivnosti@1.0.0 build
+> webpack --mode production
+
+assets by status 2.19 MiB [1m[32m[cached][39m[22m 18 assets
+assets by path [1m[32m.[39m[22m 42.3 KiB
+  assets by info 33.8 KiB [1m[32m[immutable][39m[22m
+    asset [1m[32m769.43110b556ba4799280e4.js[39m[22m 16.7 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m 1 related asset
+    asset [1m[32m64.e2621fad12cd81cdef25.js[39m[22m 9.35 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m 1 related asset
+    asset [1m[32mmain.1183ed0a8279908cb206.js[39m[22m 7.73 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m (name: main)
+  assets by status 8.47 KiB [1m[33m[compared for emit][39m[22m
+    asset [1m[32mremoteEntry.js[39m[22m 8.14 KiB [1m[32m[emitted][39m[22m [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: eaktivnosti)
+    asset [1m[32mindex.html[39m[22m 330 bytes [1m[32m[emitted][39m[22m [1m[33m[compared for emit][39m[22m
+orphan modules 4.52 MiB [1m[33m[orphan][39m[22m 1398 modules
+runtime modules 40.7 KiB 30 modules
+built modules 6.38 MiB (javascript) 252 bytes (consume-shared) 210 bytes (share-init) [1m[33m[built][39m[22m
+  modules by path [1m../../node_modules/[39m[22m 6.24 MiB 231 modules
+  modules by path [1m./src/[39m[22m 141 KiB 25 modules
+  consume-shared-module modules 252 bytes
+    [1mconsume shared module (default) react@^18.2.0 (singleton) (fallback: ../../node_...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mconsume shared module (default) antd@^5.24.9 (singleton) (fallback: ../../node_m...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 4 modules
+  provide-module modules 210 bytes
+    [1mprovide shared module (default) antd@5.29.3 = ../../node_modules/an...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-dom@18.3.1 = ../../node_modules/reac...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-query@3.39.3 = ../../node_modules/react-qu...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 2 modules
+  [1mcontainer entry[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  666.43565e497eab7507dc9e.js (289 KiB)
+  686.3c77c68ca15b45c20bb0.js (1.44 MiB)[39m[22m
+
+webpack 5.105.4 compiled with [1m[33m1 warning[39m[22m in 18922 ms
+
+> nx run eizbori:build
+
+> npm run build
+
+
+> @esustav/eizbori@1.0.0 build
+> webpack --mode production
+
+assets by status 1.9 MiB [1m[32m[cached][39m[22m 17 assets
+assets by path [1m[32m.[39m[22m 8.26 KiB
+  asset [1m[32mremoteEntry.js[39m[22m 7.94 KiB [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: eizbori)
+  asset [1m[32mindex.html[39m[22m 326 bytes [1m[33m[compared for emit][39m[22m
+orphan modules 4.48 MiB [1m[33m[orphan][39m[22m 1386 modules
+runtime modules 40.2 KiB 28 modules
+built modules 5.66 MiB (javascript) 252 bytes (consume-shared) 210 bytes (share-init) [1m[33m[built][39m[22m
+  modules by path [1m../../node_modules/[39m[22m 5.56 MiB 87 modules
+  modules by path [1m./src/[39m[22m 103 KiB 24 modules
+  consume-shared-module modules 252 bytes
+    [1mconsume shared module (default) react@^18.2.0 (singleton) (fallback: ../../node_...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mconsume shared module (default) antd@^5.24.9 (singleton) (fallback: ../../node_m...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 4 modules
+  provide-module modules 210 bytes
+    [1mprovide shared module (default) antd@5.29.3 = ../../node_modules/an...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-dom@18.3.1 = ../../node_modules/reac...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-query@3.39.3 = ../../node_modules/react-qu...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 2 modules
+  [1mcontainer entry[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  686.80dc5f6b739d2a4169c5.js (1.44 MiB)[39m[22m
+
+webpack 5.105.4 compiled with [1m[33m1 warning[39m[22m in 18915 ms
+
+> nx run epartneri:build
+
+> npm run build
+
+
+> @esustav/epartneri@1.0.0 build
+> webpack --mode production
+
+assets by status 1.89 MiB [1m[32m[cached][39m[22m 19 assets
+assets by path [1m[32m.[39m[22m 35.4 KiB
+  assets by info 27 KiB [1m[32m[immutable][39m[22m
+    asset [1m[32m638.d345beff3197eaed780e.js[39m[22m 19.3 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m 1 related asset
+    asset [1m[32mmain.79e02d3db2892e1b8024.js[39m[22m 7.65 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m (name: main)
+  assets by status 8.38 KiB [1m[33m[compared for emit][39m[22m
+    asset [1m[32mremoteEntry.js[39m[22m 8.06 KiB [1m[32m[emitted][39m[22m [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: epartneri)
+    asset [1m[32mindex.html[39m[22m 328 bytes [1m[32m[emitted][39m[22m [1m[33m[compared for emit][39m[22m
+orphan modules 4.52 MiB [1m[33m[orphan][39m[22m 1395 modules
+runtime modules 40.4 KiB 28 modules
+built modules 5.7 MiB (javascript) 252 bytes (consume-shared) 210 bytes (share-init) [1m[33m[built][39m[22m
+  modules by path [1m../../node_modules/[39m[22m 5.58 MiB 93 modules
+  modules by path [1m./src/[39m[22m 125 KiB 25 modules
+  consume-shared-module modules 252 bytes
+    [1mconsume shared module (default) react@^18.2.0 (singleton) (fallback: ../../node_...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mconsume shared module (default) antd@^5.24.9 (singleton) (fallback: ../../node_m...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 4 modules
+  provide-module modules 210 bytes
+    [1mprovide shared module (default) antd@5.29.3 = ../../node_modules/an...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-dom@18.3.1 = ../../node_modules/reac...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-query@3.39.3 = ../../node_modules/react-qu...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 2 modules
+  [1mcontainer entry[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  686.3e5c41982581248ea1fb.js (1.44 MiB)[39m[22m
+
+webpack 5.105.4 compiled with [1m[33m1 warning[39m[22m in 19160 ms
+
+> nx run eadmin:build
+
+> npm run build
+
+
+> @esustav/eadmin@1.0.0 build
+> webpack --mode production
+
+assets by status 1.86 MiB [1m[32m[cached][39m[22m 11 assets
+assets by path [1m[32m.[39m[22m 8.09 KiB
+  asset [1m[32mremoteEntry.js[39m[22m 7.78 KiB [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: eadmin)
+  asset [1m[32mindex.html[39m[22m 325 bytes [1m[33m[compared for emit][39m[22m
+orphan modules 6.61 MiB [1m[33m[orphan][39m[22m 2925 modules
+runtime modules 39.9 KiB 26 modules
+built modules 5.59 MiB (javascript) 252 bytes (consume-shared) 210 bytes (share-init) [1m[33m[built][39m[22m
+  modules by path [1m../../node_modules/[39m[22m 5.55 MiB 98 modules
+  modules by path [1m./src/[39m[22m 36.8 KiB 14 modules
+  consume-shared-module modules 252 bytes
+    [1mconsume shared module (default) react@^18.2.0 (singleton) (fallback: ../../node_...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mconsume shared module (default) antd@^5.24.9 (singleton) (fallback: ../../node_m...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 4 modules
+  provide-module modules 210 bytes
+    [1mprovide shared module (default) antd@5.29.3 = ../../node_modules/an...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-dom@18.3.1 = ../../node_modules/reac...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1mprovide shared module (default) react-query@3.39.3 = ../../node_modules/react-qu...(truncated)[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 2 modules
+  [1mcontainer entry[39m[22m 42 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  840.f5822a9cf4a995c1157d.js (1.44 MiB)[39m[22m
+
+webpack 5.105.4 compiled with [1m[33m1 warning[39m[22m in 19224 ms
+
+
+
+ NX   Successfully ran target build for 8 projects
+
+
+
+real	0m23.368s
+user	2m52.114s
+sys	0m16.222s

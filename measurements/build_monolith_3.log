@@ -1,0 +1,95 @@
+
+> frontend@0.1.0 build
+> tsc && vite build
+
+vite v6.3.3 building for production...
+transforming...
+✓ 3297 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                              0.44 kB │ gzip:   0.30 kB
+dist/assets/esustav-DSeTGiQ8.png                            22.82 kB
+dist/assets/eINFO-icon-CGo2b5hD.svg                         29.20 kB │ gzip:  11.31 kB
+dist/assets/eIZBORI-icon-CwCwZULe.svg                       45.33 kB │ gzip:  16.35 kB
+dist/assets/eAKTIVNOSTI-icon-M90Dnrvf.svg                   47.27 kB │ gzip:  18.16 kB
+dist/assets/eADMIN-icon-Dol6Aiuf.svg                        48.75 kB │ gzip:  14.62 kB
+dist/assets/znamo_da_je_suprach-icon-DDMzt_g7.svg           57.08 kB │ gzip:  21.95 kB
+dist/assets/ePARTNERI-icon-BMK0QKZc.svg                     60.72 kB │ gzip:  21.62 kB
+dist/assets/mreza-_TwTH-2Z.png                             103.52 kB
+dist/assets/Poppins-Bold-CNzhNbUJ.ttf                      150.29 kB
+dist/assets/Poppins-Regular-C1IsaolU.ttf                   154.63 kB
+dist/assets/NavBar-CgkRyxBU.css                              0.19 kB │ gzip:   0.17 kB
+dist/assets/HomeOption-jsC29bsA.css                          0.22 kB │ gzip:   0.16 kB
+dist/assets/index-CapFiCWJ.css                               3.76 kB │ gzip:   1.21 kB
+dist/assets/configmDialog-Ck3VtGgM.js                        0.21 kB │ gzip:   0.20 kB
+dist/assets/HomeOption-CqBljlk0.js                           0.31 kB │ gzip:   0.25 kB
+dist/assets/useGetIsVoted-DdfpZxOf.js                        0.34 kB │ gzip:   0.28 kB
+dist/assets/useSaveVotes-Bjj6eB95.js                         0.34 kB │ gzip:   0.28 kB
+dist/assets/Documents-BKKBaQNh.js                            0.49 kB │ gzip:   0.32 kB
+dist/assets/ScanQrCodeModal-C97KgCc5.js                      0.54 kB │ gzip:   0.37 kB
+dist/assets/AddNewPartnerModal-DcJJHffP.js                   0.62 kB │ gzip:   0.40 kB
+dist/assets/AddActivityButton-BP2x_eum.js                    0.62 kB │ gzip:   0.41 kB
+dist/assets/EditActivity-B5ItVQt5.js                         0.64 kB │ gzip:   0.41 kB
+dist/assets/useGetAllActivityType-BFrAFVfg.js                0.64 kB │ gzip:   0.31 kB
+dist/assets/RecommendationsModal-DLnafzkR.js                 0.65 kB │ gzip:   0.42 kB
+dist/assets/AddNewContactsModal-92GHh7re.js                  0.65 kB │ gzip:   0.42 kB
+dist/assets/EditPartnerButton-DV8jDwaD.js                    0.67 kB │ gzip:   0.43 kB
+dist/assets/useAddUserOnActivity-CbeDdHfV.js                 0.67 kB │ gzip:   0.34 kB
+dist/assets/AddNewNotesModal-D1Ravagv.js                     0.68 kB │ gzip:   0.43 kB
+dist/assets/EditNotesButton-Dedzdw4j.js                      0.70 kB │ gzip:   0.44 kB
+dist/assets/DeleteActivity-CoSvylVM.js                       0.71 kB │ gzip:   0.47 kB
+dist/assets/DeleteContactsButton-C9as_8RT.js                 0.71 kB │ gzip:   0.48 kB
+dist/assets/EditContactModal-Du3JWGoU.js                     0.74 kB │ gzip:   0.46 kB
+dist/assets/DeleteNotesButton-CkmwEn-C.js                    0.76 kB │ gzip:   0.48 kB
+dist/assets/VotesFormDocuments-DgyWHq5n.js                   0.81 kB │ gzip:   0.49 kB
+dist/assets/UsersWhoNotFillSuprach-ClwRHm4j.js               0.82 kB │ gzip:   0.53 kB
+dist/assets/GradesOverview-D542g6AE.js                       0.84 kB │ gzip:   0.53 kB
+dist/assets/Recommendations-CUl-0jjm.js                      0.88 kB │ gzip:   0.54 kB
+dist/assets/CommentsOverview-CvaYIUYh.js                     0.91 kB │ gzip:   0.56 kB
+dist/assets/ActionButton-CpBtu_8D.js                         0.97 kB │ gzip:   0.58 kB
+dist/assets/InfoAdminUpdateSpecificRow-BWMlOluH.js           0.97 kB │ gzip:   0.53 kB
+dist/assets/InfoListKoordinator-Cev2ZsF0.js                  1.05 kB │ gzip:   0.57 kB
+dist/assets/InfoListClan-IeY7rJLF.js                         1.17 kB │ gzip:   0.58 kB
+dist/assets/OverviewHome-BIsMRQN-.js                         1.25 kB │ gzip:   0.41 kB
+dist/assets/RecommendationsForm-D6x0Dp4J.js                  1.26 kB │ gzip:   0.72 kB
+dist/assets/CommentsAndGradesForSpecial-qj3-9MSZ.js          1.28 kB │ gzip:   0.66 kB
+dist/assets/NavBar-BS9RLjtz.js                               1.32 kB │ gzip:   0.68 kB
+dist/assets/InfoList-CC-rOa9q.js                             1.36 kB │ gzip:   0.44 kB
+dist/assets/VotesFormUP-DNGWz2KI.js                          1.43 kB │ gzip:   0.73 kB
+dist/assets/InfoAdmin-Dovs6LIn.js                            1.47 kB │ gzip:   0.73 kB
+dist/assets/CommentsButtonAndModalAndForm-MI4b68wy.js        1.53 kB │ gzip:   0.83 kB
+dist/assets/ElectionsVoditelji-h8btFP-r.js                   1.56 kB │ gzip:   0.83 kB
+dist/assets/Candidate-a-b6U0jm.js                            1.60 kB │ gzip:   0.59 kB
+dist/assets/InfoListVoditelj-BVkY-i8s.js                     1.67 kB │ gzip:   0.65 kB
+dist/assets/ElectionsDocuments-CPXa5HoU.js                   1.73 kB │ gzip:   0.90 kB
+dist/assets/ElectionsUP-Dwb59J8y.js                          1.73 kB │ gzip:   0.90 kB
+dist/assets/InfoListCertificateRequirements-b7M7tCNh.js      1.76 kB │ gzip:   0.80 kB
+dist/assets/VotesFormVoditelji-bVe46qxY.js                   1.84 kB │ gzip:   0.94 kB
+dist/assets/ContactsForm-DEIMRvVM.js                         1.99 kB │ gzip:   0.82 kB
+dist/assets/ActivityCards-fRheiM_u.js                        2.03 kB │ gzip:   0.92 kB
+dist/assets/InfoListForSpecificTeamLeader-cj-PTxVx.js        2.08 kB │ gzip:   0.84 kB
+dist/assets/InfoListForSpecificTeamMember-g4r45Czh.js        2.08 kB │ gzip:   0.82 kB
+dist/assets/NotesForm-Do_-1Aoc.js                            2.89 kB │ gzip:   1.15 kB
+dist/assets/UserOnActivityModal-B4nZuQb-.js                  2.90 kB │ gzip:   1.32 kB
+dist/assets/Grading-OerWT79O.js                              3.50 kB │ gzip:   1.27 kB
+dist/assets/ActivityList-DV41gfjR.js                         4.41 kB │ gzip:   1.34 kB
+dist/assets/dayjs.min-B4LdKLqN.js                            7.14 kB │ gzip:   3.11 kB
+dist/assets/InfoAdminButtons-DUMY7axF.js                     7.93 kB │ gzip:   2.55 kB
+dist/assets/PartnerForm-CjqkduAn.js                         10.18 kB │ gzip:   3.40 kB
+dist/assets/index-CHH_7KZw.js                               15.25 kB │ gzip:   5.30 kB
+dist/assets/progress-AOP1lick.js                            16.29 kB │ gzip:   5.96 kB
+dist/assets/index-B1DsN4yo.js                               23.69 kB │ gzip:   8.12 kB
+dist/assets/QrCodeModal-C8gOpXCX.js                         24.26 kB │ gzip:   9.16 kB
+dist/assets/UploadUsers-DWAIYYTS.js                         37.36 kB │ gzip:  13.50 kB
+dist/assets/ActivityForm-BicR6uY4.js                       110.15 kB │ gzip:  35.56 kB
+dist/assets/index-B89JxAsN.js                            1,274.31 kB │ gzip: 402.21 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 3.22s
+
+real	0m5.419s
+user	0m10.812s
+sys	0m1.537s
